@@ -62,5 +62,14 @@ SELECT * FROM trips;
 --HAVING COUNT(t.start_station) > 5
 --ORDER BY COUNT(t.start_station) DESC, name ASC;
 
---5
-SELECT * FROM trips;
+--5 need to do 2 decimal place
+--SELECT m.last_name,
+       --SUM(t.cost)
+--FROM members AS m
+--INNER JOIN trips AS t
+--ON m.member_id = t.member_id
+--INNER JOIN bikes AS b
+--ON t.bike_id = b.bike_id
+--GROUP BY m.last_name
+--HAVING SUM(t.cost) > 50
+--ORDER BY SUM(t.cost) ASC;
