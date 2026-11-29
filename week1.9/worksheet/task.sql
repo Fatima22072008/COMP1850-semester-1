@@ -21,9 +21,41 @@ SELECT * FROM trips;
 --1 there is a mistake here regarding cost and member id cause i wasnt sure which one to choose
 --SELECT m.membership,
        --SUM(cost),
-       --COUNT(m.member_id)
+       --COUNT(t.member_id)
 --FROM members AS m
 --INNER JOIN trips AS t
 --ON m.member_id = t.member_id
 --GROUP BY m.membership;
 --ORDER BY (highest to lowest trip)
+
+--2
+--SELECT first_name,
+       --last_name,
+       --COUNT(t.member_id)
+--FROM members AS m
+--INNER JOIN trips AS t
+--ON m.member_id = t.member_id
+--GROUP BY first_name
+--HAVING COUNT(t.member_id) > 10
+--ORDER BY COUNT(t.member_id) DESC, last_name ASC;
+
+--3
+--SELECT t.trip_id,
+       --m.last_name,
+       --t.start_station,
+       --t.duration_mins
+--FROM members AS m
+--INNER JOIN trips AS t
+--ON m.member_id = t.member_id
+--GROUP BY t.trip_id
+--HAVING t.duration_mins > 60
+--ORDER BY t.duration_mins DESC;
+
+--4
+SELECT s.name,
+       COUNT(t.start_station)
+FROM trips AS t
+INNER JOIN stations AS s
+ON t.start_station = s.station_id
+GROUP BY s.name
+HAVING COUNT(t.start_station) > 5;
