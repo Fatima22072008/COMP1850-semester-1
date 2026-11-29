@@ -52,10 +52,15 @@ SELECT * FROM trips;
 --ORDER BY t.duration_mins DESC;
 
 --4
-SELECT s.name,
-       COUNT(t.start_station)
-FROM trips AS t
-INNER JOIN stations AS s
-ON t.start_station = s.station_id
-GROUP BY s.name
-HAVING COUNT(t.start_station) > 5;
+--SELECT s.name,
+       --COUNT(t.start_station)
+--FROM trips AS t
+--INNER JOIN stations AS s
+--ON t.start_station = s.station_id
+--WHERE start_time LIKE '2026-11%'
+--GROUP BY s.name
+--HAVING COUNT(t.start_station) > 5
+--ORDER BY COUNT(t.start_station) DESC, name ASC;
+
+--5
+SELECT * FROM trips;
