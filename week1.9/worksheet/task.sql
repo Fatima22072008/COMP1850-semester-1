@@ -18,7 +18,12 @@
 
 SELECT * FROM trips;
 
---1
-
-
---2
+--1 there is a mistake here regarding cost and member id cause i wasnt sure which one to choose
+--SELECT m.membership,
+       --SUM(cost),
+       --COUNT(m.member_id)
+--FROM members AS m
+--INNER JOIN trips AS t
+--ON m.member_id = t.member_id
+--GROUP BY m.membership;
+--ORDER BY (highest to lowest trip)
