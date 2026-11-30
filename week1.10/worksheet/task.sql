@@ -58,6 +58,7 @@ INNER JOIN trips AS t
 ON m.member_id = t.member_id
 INNER JOIN bikes AS b
 ON t.bike_id = b.bike_id
+WHERE bike_type = 'electric'
 GROUP BY m.last_name
 HAVING ROUND(SUM(t.cost), 2) > 50
 ORDER BY ROUND(SUM(t.cost), 2) DESC;
