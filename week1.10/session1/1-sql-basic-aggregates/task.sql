@@ -13,9 +13,9 @@
 --FROM reviews;
 
 -- the number of vegetarian menu items
---SELECT COUNT(is_vegetarian) AS number_of_vegetarian_items
---FROM menu_items
---WHERE is_vegetarian = 1;
+SELECT COUNT(is_vegetarian) AS number_of_vegetarian_items
+FROM menu_items
+WHERE is_vegetarian = 1;
 
 -- the total delivery fees charged by leeds eats
 --SELECT ROUND(SUM(delivery_fee), 2) AS total_delivery_fee
