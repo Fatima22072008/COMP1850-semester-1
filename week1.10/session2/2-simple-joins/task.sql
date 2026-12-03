@@ -16,8 +16,7 @@
 
 -- Show each menu item's name next to its restaurant's name.
 
---SELECT m.name,
-       --r.name
+--ELECT *
 --FROM menu_items AS m
 --INNER JOIN restaurants AS r
 --ON m.restaurant_id = r.restaurant_id;
