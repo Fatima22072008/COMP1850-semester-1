@@ -49,9 +49,38 @@
 
 -- How many menu items does each restaurant offer? Show the restaurant's name.
 
+--SELECT COUNT(m.item_id),
+       --r.name
+--FROM menu_items AS m
+--INNER JOIN restaurants AS r
+--ON m.restaurant_id = r.restaurant_id
+--GROUP BY r.name;
 
 -- How many orders has each driver delivered? Show the driver's name, busiest first.
 
+--SELECT COUNT(o.order_id),
+       --d.name
+--FROM orders AS o
+--INNER JOIN drivers AS d
+--ON o.driver_id = d.driver_id
+--GROUP BY d.name
+--ORDER BY COUNT(o.order_id) DESC;
+
 -- Which reward has been used the most? Show its name.
 
+--SELECT r.name,
+       --MAX(t.order_id)
+--FROM rewards AS r
+--INNER JOIN reward_transactions AS t
+--ON r.reward_id = t.reward_id;
+
 -- Challenge: What is the average rating of reviews for each restaurant? Show the restaurant's name, rounded to 1 decimal place.
+
+--SELECT ROUND(AVG(re.rating),1),
+       --r.name
+--FROM reviews AS re
+--INNER JOIN orders AS o
+--ON re.order_id = o.order_id
+--INNER JOIN restaurants AS r
+--ON o.restaurant_id = r.restaurant_id
+--GROUP BY r.name;

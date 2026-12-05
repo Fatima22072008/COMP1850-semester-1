@@ -2,41 +2,39 @@
 
 
 -- 1
-SELECT restaurant_id, r.name
-FROM orders o
-JOIN restaurants r
-  ON o.restaurant_id = r.restaurant_id;
+
+--SELECT o.restaurant_id, r.name
+--FROM orders AS o
+--JOIN restaurants AS r
+--ON o.restaurant_id = r.restaurant_id;
 
 
 -- 2
-/*
-SELECT o.order_id, d.name
-FROM orders o
-JOIN drivers d
-  ON o.customer_id = d.driver_id;
-  */
+
+--SELECT o.order_id, d.name
+--FROM orders AS o
+--JOIN drivers AS d
+--ON o.customer_id = d.driver_id;
+
 
 -- 3
-/*
-SELECT o.order_id, c.name
-FROM orders o
-JOIN customers c;
-*/
 
+--SELECT o.order_id, c.name
+--FROM orders AS o
+--INNER JOIN customers AS c
+--ON o.customer_id = c.customer_id;
 
 -- 4
-/*
-SELECT o.order_id, m.name
-FROM orders o
-JOIN menu_items m
-  ON o.order_id = m.item_id;
-  */
+
+--SELECT o.order_id, m.name
+--FROM order_items AS o
+--INNER JOIN menu_items AS m
+--ON o.item_id = m.item_id;
 
 -- 5
-/*
+
 SELECT r.name, COUNT(*)
-FROM orders o
-JOIN restaurants r
-  ON o.restaurant_id = r.restaurant_id;
-  */
+FROM orders AS o
+INNER JOIN restaurants AS r
+ON o.restaurant_id = r.restaurant_id;
 
