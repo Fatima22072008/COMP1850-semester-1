@@ -40,8 +40,15 @@
 
 -- Show every reward transaction with the reward's name instead of its ID.
 
+--SELECT l.order_id,
+       --r.name,
+       --l.points_cost
+--FROM reward_transactions AS l
+--INNER JOIN rewards AS r
+--ON l.reward_id = r.reward_id;
 
 -- How many menu items does each restaurant offer? Show the restaurant's name.
+
 
 -- How many orders has each driver delivered? Show the driver's name, busiest first.
 
