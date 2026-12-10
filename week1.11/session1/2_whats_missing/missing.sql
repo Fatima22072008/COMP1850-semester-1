@@ -74,3 +74,4 @@
 --RIGHT JOIN restaurants AS r
 --ON r.restaurant_id = o.restaurant_id
 --WHERE COUNT(re.review_id) = 0;
+
